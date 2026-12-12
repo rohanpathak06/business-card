@@ -10,18 +10,19 @@ body {
 .card {
     width: 500px;
     margin: 0 auto;
-    height:200px;
+    height: 200px;
     padding: 20px;
     display: flex;
     justify-content: space-around;
     text-align: center;
-    background:  #606c38ff;
-    color: #fefae0ff;
-    border-bottom: 6px solid #bc6c25ff;;
+
+    background: #14213d;
+    color: #ffffff;
+    border-bottom: 6px solid #fca311;
 }
 
-/* --olive-leaf: #606c38ff;
---black-forest: #283618ff;
---cornsilk: #fefae0ff;
---sunlit-clay: #dda15eff;
---copperwood: #bc6c25ff; */
+/* --thistle: #cdb4dbff;
+--pastel-petal: #ffc8ddff;
+--baby-pink: #ffafccff;
+--icy-blue: #bde0feff;
+--sky-blue: #a2d2ffff; */
